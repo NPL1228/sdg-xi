@@ -1,0 +1,244 @@
+/* app/contact/contact.module.css */
+
+/* We use a specific container class instead of 'body' to avoid affecting other pages */
+.pageContainer {
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    line-height: 1.6;
+    background-color: #000;
+    min-height: 100vh;
+}
+
+.navigationBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: fixed; 
+    top: 0;
+    width: 100%;
+    z-index: 1000; 
+    color: #fff;
+    background-color: #1a1a1a; 
+}
+
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.navigationBar nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navigationBar nav ul li {
+    margin-left: 30px;
+}
+
+.navigationBar nav ul li a {
+    padding: 5px 0;
+    transition: color 0.3s;
+    color: #fff;
+    text-decoration: none;
+}
+
+.navigationBar nav ul li a:hover,
+.navigationBar nav ul li a.active {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+}
+
+.navButtons {
+    display: flex;
+    gap: 15px;
+}
+
+.signUpBtn, .signInBtn {
+    background-color: #007bff;
+    color: white;
+    padding: 15px 15px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.signUpBtn:hover, .signInBtn:hover {
+    background-color: #5da0e8;
+}
+
+.heroSection {
+    position: relative;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    /* We will handle the background image in the TSX file to ensure paths work */
+    z-index: 1; 
+}
+
+.heroSection::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.4) 0%, 
+        rgba(0, 0, 0, 0.7) 100% 
+    );
+    z-index: -1;
+}
+
+.heroContent h1 {
+    font-size: 4.5em;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.heroContent p {
+    font-size: 1.5em;
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.contactInfoSection {
+    padding: 75px 5%;
+    text-align: center;
+}
+
+.contactDetailsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.8em;
+}
+
+.contactDetailsGrid p {
+    margin: 0;
+}
+
+.detailValue {
+    font-weight: bold;
+    font-size: 0.9em;
+    color: #007bff;
+}
+
+.officeHours p {
+    margin-top: 5px;
+    font-size: 0.8em;
+}
+
+.feedbackLink a {
+    text-decoration: underline;
+    color: #28a745;
+    font-size: 1em;
+}
+
+.meetUsSection {
+    padding: 60px 5%;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.meetUsSection h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.meetUsContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.officeImage img {
+    max-width: 750px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.officeAddress {
+    text-align: left;
+    font-size: 1.3em;
+    line-height: 1.3;
+}
+
+.footer {
+    background-color: #1a1a1a;
+    color: #bbb;
+    padding: 20px 5%;
+    text-align: center;
+    font-size: 1.2em;
+    margin-top: 40px;
+}
+
+/* Responsive Adjustments */
+@media (min-width: 768px) {
+    .contactDetailsGrid {
+        grid-template-columns: repeat(2, 1fr);
+        text-align: left;
+    }
+
+    .officeHours {
+        grid-column: span 2;
+        text-align: center;
+    }
+
+    .feedback {
+        grid-column: span 2; 
+        text-align: center;
+    }
+
+    .meetUsContent {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .officeAddress {
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    .navigationBar {
+        flex-direction: column;
+        align-items: flex-start;
+        position: relative;
+        background-color: #000;
+    }
+
+    .navigationBar nav ul {
+        flex-direction: column;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .navigationBar nav ul li {
+        margin: 5px 0;
+    }
+
+    .heroContent h1 {
+        font-size: 2.5em;
+    }
+
+    .heroContent p {
+        font-size: 1em;
+    }
+}

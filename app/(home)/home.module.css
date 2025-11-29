@@ -1,0 +1,273 @@
+.pageContainer {
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  line-height: 1.6;
+  background-color: #000; 
+  min-height: 100vh;
+  overflow-x: hidden; 
+}
+
+.heroSection {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start; /* Align content to the left */
+  align-items: center;
+  text-align: left; /* Text alignment */
+  color: #fff;
+  overflow: hidden;
+  padding-left: 5%; /* Adjust for spacing from the left edge */
+  padding-right: 5%;
+}
+
+.heroBackgroundImage {
+  z-index: 0; /* Background image */
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0.7) 30%,
+    rgba(0, 0, 0, 0.2) 70%,
+    rgba(0, 0, 0, 0.0) 100%
+  ); /* Gradient overlay as seen in picture */
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2; /* Content over overlay */
+  max-width: 650px; /* Limit content width as in picture */
+}
+
+.heroTitle {
+  font-size: 3.5em; /* Adjust font size */
+  font-weight: bold;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.heroSubtitle {
+  display: block; /* Forces "Improve Your Well-being" to a new line */
+  font-size: 0.9em; /* Slightly smaller than main title */
+}
+
+.heroDescription {
+  font-size: 1.2em;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  line-height: 1.7;
+  color: #ccc;
+  text-align:justify
+}
+
+.heroButtons {
+  display: flex;
+  gap: 20px; /* Space between buttons */
+  flex-wrap: wrap; /* Allow buttons to wrap on smaller screens */
+}
+
+.getStartedButton,
+.learnMoreButton {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+.getStartedButton {
+  background-color: #007bff; /* Blue button */
+  color: white;
+  border: 1px solid #007bff;
+}
+
+.getStartedButton:hover {
+  background-color: #04686a; 
+  border-color: #0056b3;
+}
+
+.learnMoreButton {
+  background-color: transparent; /* Transparent button */
+  color: white;
+  border: 1px solid #007bff; /* Blue border */
+}
+
+.learnMoreButton:hover {
+  background-color: #007bff; /* Blue fill on hover */
+  color: white;
+}
+
+/* --- Importance of Urban Health Section --- */
+.urbanHealthSection {
+  display: flex;
+  flex-direction: column; /* Stack on small screens */
+  align-items: center;
+  gap: 50px;
+  padding: 80px 5%;
+  background-color: #fff; /* White background as in picture */
+  color: #333; /* Dark text for white background */
+}
+
+.urbanHealthImageContainer {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.urbanHealthImage {
+  width: 100%;
+  height: auto;
+}
+
+.urbanHealthText {
+  max-width: 800px;
+  text-align: left;
+}
+
+.urbanTextContainer {
+  margin-bottom: 20px;
+  border: 3.5px solid #000;
+  padding: 1.5em;
+}
+
+.urbanHealthText h2 {
+  font-size: 2.5em;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color:#000
+}
+
+.urbanHealthText p {
+  font-size: 1.2em;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+/* --- Air Pollution Section --- */
+.airPollutionSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 5%;
+  background-color: #000; /* Ensure the page background here is black */
+}
+
+.airPollutionContentWrapper {
+  display: flex;
+  flex-direction: column; /* Stack image and text on small screens */
+  background-color: #fff; /* White background for the content block */
+  color: #333; /* Dark text for the white background */
+  max-width: 1200px; /* Max width for the entire white block */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.airPollutionImageContainer {
+  flex-shrink: 0;
+  width: 100%; /* Image takes full width of wrapper on small screens */
+  height: auto;
+}
+
+.airPollutionImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.airPollutionText {
+  padding: 40px; /* Padding inside the text block */
+  max-width: 700px;
+  text-align: left;
+}
+
+.airPollutionText h2 {
+  font-size: 2.8em;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #000;
+}
+
+.airPollutionText p {
+  font-size: 1.05em;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* --- Footer (consistent with other pages) --- */
+.footer {
+  background-color: #1a1a1a;
+  color: #bbb;
+  padding: 20px 5%;
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 0; 
+}
+
+
+/* --- Responsive Adjustments --- */
+@media (min-width: 768px) {
+  .heroTitle {
+    font-size: 4.5em;
+  }
+  .heroDescription {
+    font-size: 1.2em;
+  }
+  .heroButtons {
+    justify-content: flex-start;
+  }
+
+  .urbanHealthSection {
+    flex-direction: row; 
+    text-align: left;
+    gap: 80px;
+  }
+  .urbanHealthText h2 {
+    font-size: 2.8em;
+  }
+
+  .airPollutionSection {
+    flex-direction: row-reverse;
+    text-align: left;
+    gap: 80px;
+  }
+
+  /* AIR POLLUTION SECTION (Image on Right) */
+  .airPollutionContentWrapper {
+    flex-direction: row-reverse; /* <-- KEY CHANGE: Puts image on right, text on left */
+  }
+
+
+  .airPollutionImageContainer {
+    width: 50%; /* Image takes exactly half width */
+    max-width: none;
+  }
+
+  .airPollutionText {
+    width: 50%; /* Text takes exactly half width */
+    padding: 60px 40px; /* Ensure sufficient padding on desktop */
+    /* Use the same padding values as the Urban Health text block */
+  }
+}
+
+@media (min-width: 1024px) {
+  .heroTitle {
+    font-size: 5.5em;
+  }
+}

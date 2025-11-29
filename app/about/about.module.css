@@ -1,0 +1,219 @@
+/* --- General / Reset --- */
+.pageContainer {
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  line-height: 1.6;
+  background-color: #000; 
+  min-height: 100vh;
+  overflow-x: hidden; 
+}
+
+.mainContent {
+  padding-top: 60px; 
+}
+
+/* --- Hero Section --- */
+.heroSection {
+  position: relative;
+  height: 60vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden; 
+  /* Make hero span the full viewport width regardless of parent container */
+  width: 100vw;
+  left: 50%;
+  margin-left: -50vw;
+}
+
+.heroImage {
+  z-index: 0; 
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* Darker overlay for text readability */
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2; /* Text over overlay */
+  padding: 0 20px;
+}
+
+.heroContent h1 {
+  font-size: 3.8em;
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.heroContent p {
+  font-size: 1.3em;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* --- Mission and Vision Section --- */
+.missionVisionSection {
+  display: flex;
+  flex-direction: column; /* Stack on small screens */
+  align-items: center;
+  gap: 50px;
+  padding: 80px 5%;
+  background-color: #fff; /* White background as per image */
+  color: #333; /* Dark text for white background */
+}
+
+.missionImageContainer {
+  flex-shrink: 0; 
+  width: 100%;
+  max-width: 200px; 
+  height: auto; 
+  border-radius: 8px;
+  overflow: hidden; 
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2);
+}
+
+.missionImage {
+  width: 100%;
+  height: auto;
+  display: block; 
+}
+
+.missionText {
+  max-width: 600px;
+  text-align: center; /* Default center on small screens */
+}
+
+.missionText h2 {
+  font-size: 2.8em;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #000; /* Black for heading */
+}
+
+.missionText p {
+  font-size: 1.4em;
+  line-height: 1.8;
+  color: #1c1b1b;
+  text-align:justify
+}
+
+/* --- Meet Our Team Section --- */
+.teamSection {
+  padding: 80px 5%;
+  background-color: #000; /* Black background */
+  text-align: center;
+}
+
+.teamHeading {
+  font-size: 2.8em;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.teamDescription {
+  font-size: 1.3em;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 60px auto; /* Center and add bottom margin */
+  line-height: 1.7;
+  color: #ccc;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsive grid */
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.teamMember {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1a1a1a; /* Darker background for team cards */
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.memberPhoto {
+  border-radius: 85%; /* Circular images */
+  width: 130px; /* Fixed size */
+  height: 170px; /* Fixed size */
+  object-fit:cover; /* Ensures image covers circular area */
+  margin-bottom: 20px;
+  border: 3px solid #007bff; /* Blue border for photos */
+}
+
+.teamMember h3 {
+  font-size: 1.5em;
+  margin-bottom: 5px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.teamMember p {
+  font-size: 1.3em;
+  color: #bbb;
+}
+
+/* --- Footer (consistent with other pages) --- */
+.footer {
+  background-color: #1a1a1a;
+  color: #bbb;
+  padding: 20px 5%;
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 40px;
+}
+
+/* --- Responsive Adjustments --- */
+@media (min-width: 768px) {
+  .heroContent h1 {
+    font-size: 4.5em;
+  }
+  
+  .heroContent p {
+    font-size: 1.5em;
+  }
+
+  .missionVisionSection {
+    flex-direction: row; /* Side-by-side on larger screens */
+    text-align: left;
+    gap: 80px;
+  }
+
+  .missionImageContainer {
+    max-width: 50%; /* Adjust image width in row layout */
+  }
+
+  .missionText {
+    text-align: left;
+  }
+
+  .missionText h2 {
+    font-size: 3.2em;
+  }
+
+  .teamGrid {
+    grid-template-columns: repeat(4, 1fr); /* 4 columns on large screens */
+  }
+}
+
+@media (min-width: 1024px) {
+  .heroContent h1 {
+    font-size: 5em;
+  }
+}

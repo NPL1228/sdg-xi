@@ -1,0 +1,175 @@
+/* --- General / Reset --- */
+.pageContainer {
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  line-height: 1.6;
+  background-color: #000;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.mainContent {
+  padding-top: 60px;
+}
+
+/* --- Hero/Header Section (Based on 4.jpg) --- */
+.heroSection {
+  position: relative;
+  /* Reduced height to match the compact header in 4.jpg */
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  color: #fff;
+  overflow: hidden;
+  padding-left: 5%; /* For content alignment */
+  padding-right: 5%;
+}
+
+.heroImage {
+  z-index: 0;
+  filter: brightness(0.5); /* Darken the image like in 4.jpg */
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  /* Vertically center the content */
+  margin-top: -50px; 
+}
+
+.heroContent h1 {
+  font-size: 3.5em;
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* --- Services Description Section --- */
+.servicesDescriptionSection {
+  padding: 80px 5%;
+  background-color: #000;
+  color: #fff;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.servicesDescriptionSection p {
+  font-size: 1.3em;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* --- User Guide Section --- */
+.userGuideSection {
+  padding: 80px 5%;
+  background-color: #000;
+  text-align: center;
+}
+
+.userGuideHeading {
+  font-size: 3em;
+  font-weight: bold;
+  margin-bottom: 60px;
+  color: #fff;
+}
+
+.userGuideGrid {
+  display: grid;
+  grid-template-columns: 1fr; /* Single column on small screens */
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.guideStep {
+  text-align: left;
+  background-color: #1a1a1a; /* Darker background for steps */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.guideStep h2 {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fff;
+  border-bottom: 2px solid #007bff; /* Blue underline for title */
+  padding-bottom: 10px;
+}
+
+.guideStep ul {
+  list-style: none; /* Remove default bullets */
+  padding-left: 0;
+}
+
+.guideStep ul li {
+  font-size: 1.2em;
+  margin-bottom: 12px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.guideStep ul li::before {
+  content: '•'; /* Custom bullet point */
+  color: #007bff; /* Blue color */
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+
+/* --- Footer (consistent with other pages) --- */
+.footer {
+  background-color: #1a1a1a;
+  color: #bbb;
+  padding: 20px 5%;
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 40px;
+}
+
+/* --- Responsive Adjustments --- */
+@media (min-width: 768px) {
+  .heroContent {
+    max-width: 1000px;
+  }
+
+  .heroContent h1 {
+    font-size: 4.5em;
+  }
+
+  .userGuideGrid {
+    /* Mimic the 2-column zig-zag layout from 4.jpg */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: space-between;
+  }
+  
+  .guideStep {
+    width: calc(50% - 20px); /* Two columns with a gap */
+  }
+
+  /* To mimic the vertical alignment in 4.jpg, steps will need manual vertical positioning or a different grid structure, 
+     but for a clean responsive layout, a standard flex/grid is safer.
+     The current flex wrap simulates the side-by-side nature.
+  */
+}

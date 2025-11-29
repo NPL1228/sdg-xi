@@ -1,0 +1,26 @@
+/* 1. Bot Message Text Color */
+.react-chatbot-kit-chat-bot-message {
+  color: #ffffff; /* Example: White text */
+  /* background-color: #2898ec; (Managed in config.ts, but can be overridden here) */
+}
+
+/* 2. User Message Text Color */
+.react-chatbot-kit-chat-user-message {
+  color: #333333; /* Example: Dark gray text */
+}
+
+/* 3. Input Field Text Color */
+.react-chatbot-kit-chat-input {
+  color: #333333; /* Color of text while typing */
+}
+
+/* 4. Input Field Placeholder Color */
+.react-chatbot-kit-chat-input::placeholder {
+  color: #6b7280; /* Darker gray for better visibility */
+  opacity: 1; /* Firefox fix */
+}
+
+/* 5. Header Text Color */
+.react-chatbot-kit-chat-header {
+  color: #6b7280;
+}
